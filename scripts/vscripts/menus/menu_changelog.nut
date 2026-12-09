@@ -1,5 +1,11 @@
 ::CHANGELOG <- [
 	{
+		name = "v1.7.10"
+		changelog = [
+			"Added Winter 2026 content."
+		]
+	}
+	{
 		name = "v1.7.9"
 		changelog = [
 			"Adjusted lighting and shadows\nto be more neutral colored."
